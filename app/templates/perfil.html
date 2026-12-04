@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}Meu perfil | Sistema Flask MVC{% endblock %}
+{% block content %}
+<section class="profile-card"><h1>Perfil do usuário</h1>
+  <dl><dt>ID</dt><dd>{{ usuario.id }}</dd><dt>Nome</dt><dd>{{ usuario.nome }}</dd><dt>E-mail</dt><dd>{{ usuario.email }}</dd><dt>Tipo de conta</dt><dd><span class="badge">{{ usuario.tipo_usuario }}</span></dd></dl>
+</section>
+{% endblock %}

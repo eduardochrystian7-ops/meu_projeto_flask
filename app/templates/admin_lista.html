@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Usuários | Painel admin{% endblock %}
+{% block content %}
+<section class="page-admin"><h1>Gerenciamento de usuários</h1><p>Usuários cadastrados no banco de dados.</p>
+  <div class="table-responsive"><table><thead><tr><th>ID</th><th>Nome</th><th>E-mail</th><th>Tipo</th></tr></thead><tbody>
+    {% for usuario in usuarios %}<tr><td>{{ usuario.id }}</td><td>{{ usuario.nome }}</td><td>{{ usuario.email }}</td><td><span class="badge">{{ usuario.tipo_usuario }}</span></td></tr>{% else %}<tr><td colspan="4">Nenhum usuário cadastrado.</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% endblock %}
